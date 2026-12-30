@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "releaseSequence": 21,
+  "releaseSequence": 22,
   "packages": [
     {
       "name": "AptoideTV-5.0.2",
@@ -87,6 +87,18 @@
       }
     },
     {
+      "name": "VTVgoTV12.6.29",
+      "packageName": "vn.vtv.vtvgotv",
+      "versionCode": 316,
+      "format": "splitZip",
+      "forceInstall": false,
+      "payload": {
+        "path": "payload/vn.vtv.vtvgotv-316-6d0924de740a.zip",
+        "sha256": "6d0924de740a6f51ef9a8392087c7ccf060b62a15009b81712f67b26cc05a36e",
+        "size": 36123247
+      }
+    },
+    {
       "name": "Xplore",
       "packageName": "com.lonelycatgames.Xplore",
       "versionCode": 42004,
@@ -115,5 +127,5 @@
       "userId": 0
     }
   ],
-  "releaseId": "v3-402ee36c7a0f1fbd01f3"
+  "releaseId": "v3-fe14eded2569e686d344"
 }
