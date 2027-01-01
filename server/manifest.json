@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "releaseSequence": 22,
+  "releaseSequence": 23,
   "packages": [
     {
       "name": "AptoideTV-5.0.2",
@@ -75,18 +75,6 @@
       }
     },
     {
-      "name": "smarttube_stable",
-      "packageName": "org.smarttube.stable",
-      "versionCode": 2384,
-      "format": "apk",
-      "forceInstall": false,
-      "payload": {
-        "path": "payload/org.smarttube.stable-2384-9705f4452c52.apk",
-        "sha256": "9705f4452c52fc563b6f31f6164eb4d2007f0f611f46de28184a83e412fd908c",
-        "size": 24981437
-      }
-    },
-    {
       "name": "VTVgoTV12.6.29",
       "packageName": "vn.vtv.vtvgotv",
       "versionCode": 316,
@@ -127,5 +115,5 @@
       "userId": 0
     }
   ],
-  "releaseId": "v3-fe14eded2569e686d344"
+  "releaseId": "v3-1f4515053bcd6b84f252"
 }
